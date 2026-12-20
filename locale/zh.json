@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "MemSearch with ripgrep",
+    "description": "为 DSH 提供共享 Markdown 记忆：自动捕获与摘要、向量检索 + ripgrep 原始 Markdown 关键词召回，并在缺少 ripgrep 时自动下载到插件目录。"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "MemSearch with ripgrep",
+    "description": "Adds shared Markdown memory to DSH with capture, summarization, hybrid vector + ripgrep raw-Markdown recall, and automatic ripgrep provisioning into the plugin directory."
+  }
+}

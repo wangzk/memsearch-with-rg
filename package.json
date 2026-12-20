@@ -1,0 +1,71 @@
+{
+  "name": "dsh-memsearch-with-rg",
+  "version": "0.2.0",
+  "description": "MemSearch plugin for DeepSeek Harness with hybrid vector + ripgrep raw-Markdown recall and automatic ripgrep provisioning.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": {
+      "types": null,
+      "default": "./index.js"
+    },
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "runtime.js",
+    "ripgrep.js",
+    "client.js",
+    "cordis.patch.yml",
+    "prompts/",
+    "skills/",
+    "scripts/",
+    "vendor/",
+    "locale/*.json",
+    "icon.svg",
+    "LICENSE",
+    "README.md",
+    "README.zh-CN.md"
+  ],
+  "license": "MIT",
+  "author": "wangzk",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wangzk/memsearch-with-rg.git"
+  },
+  "homepage": "https://github.com/wangzk/memsearch-with-rg#readme",
+  "bugs": {
+    "url": "https://github.com/wangzk/memsearch-with-rg/issues"
+  },
+  "keywords": [
+    "memsearch",
+    "memory",
+    "deepseek-harness",
+    "dsh",
+    "ripgrep",
+    "rg",
+    "cordis",
+    "plugin"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=22.19"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-llm": "*"
+  }
+}
